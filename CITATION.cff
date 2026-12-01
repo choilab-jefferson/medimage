@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use the medimage course or notebooks in your teaching or research, please cite it as below."
+title: "medimage: Quantitative Medical Image Analysis with Python"
+type: software
+authors:
+  - family-names: Choi
+    given-names: Wookjin
+    orcid: "https://orcid.org/0000-0001-8038-5876"
+    affiliation: "Sidney Kimmel Medical College, Thomas Jefferson University"
+repository-code: "https://github.com/choilab-jefferson/medimage"
+url: "https://qradiomics.com/posts/2026-08-04-introducing-medimage/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - medical-imaging
+  - radiomics
+  - dicom
+  - body-composition
+  - google-colab
+  - python
+  - education
